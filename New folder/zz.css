@@ -1,0 +1,284 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+.calling{
+    display: flex;
+}
+.message{
+    display: flex
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 10px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(88, 88, 201);
+    color: white;
+    position: relative;
+    margin-left: -0.5px;
+    width: 90.6%;
+    padding: 30px 70px;
+}
+.head h4,.head h5,.head h6,.head h3{
+    display: inline;
+}
+.head h3,.head h4{
+    font-size: 30px;
+}
+.head h4{
+    color: rgb(21, 21, 65);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    padding: 20px;
+    font-weight: bold;
+    position:sticky;
+    left: 100px;
+    top: 0;
+    z-index: 1;
+    background-color: white;
+}
+.navbar a[href]{
+    padding: 10px;
+    color: black;
+}
+.link{
+    background-color: rgb(88, 88, 201);
+    color: white;
+    padding: 15px;
+    width: 120px;
+}
+.link a[href]{
+    color: white;
+}
+p{
+    font-size: 12px;
+}
+.navbar a[href]:hover{
+    color:  rgb(88, 88, 201);
+}
+.sec1{
+    background-image: url(telescope3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding:300px 120px;
+    color: white;
+    margin-top: -60px;
+    background-color: white;
+    position: relative;
+}
+.blur{
+    width: 100%;
+    position:absolute;
+    height: 75%;
+    background: linear-gradient(rgba(0, 0, 0, 0.308));
+    top: 0;
+    left: 0;
+    padding: 150px 120px 0 120px;
+    color: white;
+}
+.sec2{
+    background-color: white;
+}
+.up{
+    display: flex;
+    padding: 70px;
+    margin: 0;
+    background-color: white;
+}
+.imgs{
+    width: 100%;
+    position: relative;
+}
+.imgs img{
+    margin: -3px;
+}
+.box25{
+    position: absolute;
+    bottom:3%;
+    right:15%;
+    width: 250px;
+    height: 250px;
+    color: white;
+    padding: 30px;
+    background-color: rgb(88, 88, 201);
+    text-align: center;
+}
+.box25 img{
+    border-radius: 100%;
+}
+.box25 h2{
+    font-size: 40px;
+    margin-top: 0;
+}
+.circles h3{
+    font-size: 40px;
+    color: rgb(17, 17, 110);
+}
+.circles p{
+    font-size: 12px;
+}
+.circle{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    position: relative;
+}
+.circle1{
+    background-color: rgb(88, 88, 201);
+    color: white;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    position: relative;
+   
+}
+.circle2{
+    background-color: rgb(124, 124, 179);
+    color: white;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    position: relative;
+}
+.circle3{
+    background-color: rgb(3, 3, 88);
+    color: white;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    position: absolute;
+    top:60%;
+    left: 36%;
+}
+.down{
+    display: flex;
+    margin: 20px;
+    box-shadow: 0 0 5px gainsboro;
+    border-radius: 5px;
+}
+.flex{
+    width: 200px;
+    padding: 30px 70px;
+    color: rgb(88, 88, 201)
+}
+.sec3{
+    background-image: url(blue2.jpg);
+    color: white;
+    display: flex;
+    padding: 50px;
+    padding-bottom: 0;
+    justify-content: center;
+}
+.test-box{
+    background-color: white;
+    color: black;
+    padding: 30px;
+    width: 40%;
+}
+.flex2{
+    display: flex;
+}
+.sec4{
+    padding: 50px 120px;
+    background-color: azure;
+}
+.sec4 h2,.sec4 p{
+    margin: auto;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.play{
+    padding: 170px 300px;
+    font-size: 60px;
+}
+.rates{
+    background-color: rgb(53, 53, 136);
+    padding: 30px;
+}
+.rates input{
+    width: 100%;
+}
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 55px;
+    padding: 0px;
+    margin-right:100px;
+}
+.boxes .flex{
+    padding: 20px;
+    box-shadow: 0 0 5px rgba(204, 204, 204, 0.596);
+    background-color: white;
+    border-radius: 5px;
+}
+.flex:hover{
+    transform: translateX(20px);
+    transition: 0.5s;
+    color: rgb(255, 255, 255);
+    background-color: rgb(110, 110, 151);
+}
+.drjohn{
+    display: flex;
+    margin: 30px;
+    padding: 50px;
+}
+.sidejohn{
+    margin: 100px 30px;
+}
+.sidejohn p{
+    font-size: 20px;
+}
+.sidejohn h2, .sidejohn h3{
+    color: rgb(108, 108, 192);
+}
+.others{
+    display: flex;
+    justify-content: space-around;
+    background-color: azure;
+    padding: 50px 0;
+}
+.others img{
+    width: 300px;
+}
+.doc{
+    background-color: white;
+}
+.sec6{
+    background-image: url(blue.png.jpg);
+    color: white;
+    padding: 50px 300px;
+    display: flex;
+    gap: 40px;
+}
+.sec6 img{
+    border-radius: 100%;
+}
+.side1{
+    width: 400px;
+}
+.side1 h2{
+    font-size: 30px;
+}
+.sec6 p{
+    font-size: 15px;
+}
+.side2{
+    background-color: white;
+    color: black;
+    padding: 30px;
+    width: 400px;
+}
